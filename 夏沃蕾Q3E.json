@@ -1,0 +1,196 @@
+{
+    "Macro": {
+        "CycleNumber": 1,
+        "ID": 8,
+        "IgnoreDelay": false,
+        "InfoList": [
+            {
+                "Action": 1,
+                "Delay": 0,
+                "KeyCode": 20,
+                "Type": 0,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 30,
+                "KeyCode": 0,
+                "Type": 2,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 0,
+                "KeyCode": 20,
+                "Type": 0,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 900,
+                "KeyCode": 0,
+                "Type": 2,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 1,
+                "Delay": 0,
+                "KeyCode": 26,
+                "Type": 0,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 10,
+                "KeyCode": 0,
+                "Type": 2,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 1,
+                "Delay": 0,
+                "KeyCode": 8,
+                "Type": 0,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 200,
+                "KeyCode": 0,
+                "Type": 2,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 0,
+                "KeyCode": 8,
+                "Type": 0,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 200,
+                "KeyCode": 0,
+                "Type": 2,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 1,
+                "Delay": 0,
+                "KeyCode": 8,
+                "Type": 0,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 200,
+                "KeyCode": 0,
+                "Type": 2,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 0,
+                "KeyCode": 8,
+                "Type": 0,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 200,
+                "KeyCode": 0,
+                "Type": 2,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 1,
+                "Delay": 0,
+                "KeyCode": 8,
+                "Type": 0,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 10,
+                "KeyCode": 0,
+                "Type": 2,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 0,
+                "KeyCode": 8,
+                "Type": 0,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 10,
+                "KeyCode": 0,
+                "Type": 2,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 0,
+                "KeyCode": 26,
+                "Type": 0,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 400,
+                "KeyCode": 0,
+                "Type": 2,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 1,
+                "Delay": 0,
+                "KeyCode": 33,
+                "Type": 0,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 10,
+                "KeyCode": 0,
+                "Type": 2,
+                "X": 0,
+                "Y": 0
+            },
+            {
+                "Action": 0,
+                "Delay": 0,
+                "KeyCode": 33,
+                "Type": 0,
+                "X": 0,
+                "Y": 0
+            }
+        ],
+        "Name": "夏沃蕾Q3E",
+        "PlayType": 1
+    },
+    "Platform": "AHub"
+}

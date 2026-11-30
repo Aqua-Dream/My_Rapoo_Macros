@@ -1,0 +1,3028 @@
+{
+  "Macro": {
+    "CycleNumber": 0,
+    "ID": 0,
+    "IgnoreDelay": false,
+    "InfoList": [
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 8,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 8,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 290,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 131,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 230,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 20,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 20,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 652,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 131,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 230,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 35,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 131,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 230,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 131,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 340,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 600,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 23,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 23,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 23,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 16,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 15,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 18,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 23,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 24,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 131,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 230,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 131,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 231,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 131,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 342,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 600,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 131,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 230,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 100,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 110,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 200,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 250,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 131,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 340,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 600,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 23,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 23,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 23,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 16,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 15,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 18,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 23,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 24,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 131,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 232,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 35,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 131,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 230,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 105,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 110,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 195,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 710,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 131,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 230,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 100,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 110,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 200,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 250,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 241,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 4,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 22,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 20,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 7,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 26,
+        "Type": 0,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 30,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 103,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 330,
+        "KeyCode": 0,
+        "Type": 2,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 1,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      },
+      {
+        "Action": 0,
+        "Delay": 0,
+        "KeyCode": 240,
+        "Type": 1,
+        "X": 0,
+        "Y": 0
+      }
+    ],
+    "Name": "双丝头277帧",
+    "PlayType": 3
+  },
+  "Platform": "AHub"
+}
