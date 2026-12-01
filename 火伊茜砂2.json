@@ -5,6 +5,14 @@
         "IgnoreDelay": false,
         "InfoList": [
             {
+                "Action": 0,
+                "Delay": 500,
+                "KeyCode": 0,
+                "Type": 2,
+                "X": 0,
+                "Y": 0
+            },
+            {
                 "Action": 1,
                 "Delay": 0,
                 "KeyCode": 8,
@@ -22,7 +30,7 @@
             },
             {
                 "Action": 0,
-                "Delay": 450,
+                "Delay": 500,
                 "KeyCode": 0,
                 "Type": 2,
                 "X": 0,
@@ -46,7 +54,7 @@
             },
             {
                 "Action": 0,
-                "Delay": 900,
+                "Delay": 500,
                 "KeyCode": 0,
                 "Type": 2,
                 "X": 0,
@@ -70,7 +78,7 @@
             },
             {
                 "Action": 0,
-                "Delay": 800,
+                "Delay": 600,
                 "KeyCode": 0,
                 "Type": 2,
                 "X": 0,
@@ -94,7 +102,7 @@
             },
             {
                 "Action": 0,
-                "Delay": 300,
+                "Delay": 350,
                 "KeyCode": 0,
                 "Type": 2,
                 "X": 0,
@@ -214,7 +222,7 @@
             },
             {
                 "Action": 0,
-                "Delay": 400,
+                "Delay": 800,
                 "KeyCode": 0,
                 "Type": 2,
                 "X": 0,
@@ -238,7 +246,7 @@
             },
             {
                 "Action": 0,
-                "Delay": 300,
+                "Delay": 200,
                 "KeyCode": 0,
                 "Type": 2,
                 "X": 0,
